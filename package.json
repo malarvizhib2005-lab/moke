@@ -1,0 +1,4 @@
+{"name":"mock-interview","private":true,"type":"module",
+"scripts":{"dev":"next dev","build":"next build","start":"next start","test":"tsx --test test/*.test.ts","load":"node scripts/load.mjs","sample":"node scripts/sample.mjs"},
+"dependencies":{"next":"^15","react":"^19","react-dom":"^19","better-sqlite3":"^12"},
+"devDependencies":{"typescript":"^5","tsx":"^4","@types/node":"^22","@types/react":"^19","@types/better-sqlite3":"^7"}}
